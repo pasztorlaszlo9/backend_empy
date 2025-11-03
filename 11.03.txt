@@ -1,0 +1,78 @@
+2025-11-03
+
+
+---------------
+Angular dolgozat:
+- Projekt készítés
+- Komponens készítés
+- TS oldalon egy tömbkészítés (szöveg tartalommal)
+	@for paranccsal használni - HTML lista
+- TS oldalon egy tömbkészítés (objektum tartalommal)
+	@for paranncsal haszálni - HTML táblázat
+- Kép beillesztése
+
+
+-------------------
+
+Backend ORM
+
+Adatbázis
+Modell
+
+Start -> XAMPP
+	|	MySql indítás
+	|	Apache indítás
+	
+http://localhost/phpmyadmin/
+
+Ha nem müködik a fenti link:
+
+C:\xampp\mysql\bin
+
+mysql -u root
+show databases;
+drop database empy;
+
+
+empy/
+  |-app/
+  |  |-database/
+  |  |   `-database.js
+  |  `-models/
+  |      `-employee.js
+  |-.env (létrehozás -> új fájl -> név: .env)
+  `-package.json
+  
+  
+  
+mkdir empy
+cd empy
+npm init -y
+npm install express
+npm install sequelize
+npm install mariadb
+npm install --save-dev nodemon
+
+npm install dotenv-flow
+npm install morgan
+
+npm run dev
+res localhost:8000/api/employees
+
+res post = create
+res put = update
+res delete = törlés
+
+res post localhost:8000/api/employees 
+name="Erős István"
+city=Szeged
+salary=395.8
+
+res post localhost:8000/api/employees 
+name="Para Ernő"
+
+res put localhost:8000/api/employees/2 
+city=Hatvan
+
+res delete localhost:8000/api/employees/3 
+
